@@ -2,6 +2,6 @@
 
 - 3 cups rice
 - 1 cup urad dal
-- salt
+- 1 tsp salt
 
 Soak 6 hours. Grind. Ferment overnight.
