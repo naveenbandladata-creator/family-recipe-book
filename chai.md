@@ -7,4 +7,4 @@
 - 2 pinches cardamom
 - 1 small piece ginger
 
-Boil water, add tea, milk, sugar. Simmer 4 minutes. Serve hot.
+Boil water, add tea, milk, sugar. Simmer 4 minutes. Serve hot with biscuits.
