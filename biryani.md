@@ -2,7 +2,7 @@
 
 - 500 g basmati rice
 - 750 g chicken
-- 2 onions
+- 3 onions
 - 1 tsp chilli powder
 - 1 cup yogurt
 
