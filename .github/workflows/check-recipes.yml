@@ -1,0 +1,9 @@
+name: Check recipes
+on: pull_request
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: Every recipe has a title, ingredients and a method
+        run: python3 .github/check_recipes.py
