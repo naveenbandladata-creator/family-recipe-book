@@ -4,6 +4,7 @@
 - 1 cup milk
 - 2 tsp tea leaves
 - 2 tsp sugar
-- 1 pinch cardamom
+- 2 pinches cardamom
+- 1 small piece ginger
 
 Boil water, add tea, milk, sugar. Simmer 3 minutes.
