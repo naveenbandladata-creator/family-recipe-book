@@ -1,0 +1,13 @@
+name: Shop order
+on: push
+jobs:
+  order:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Use the shop password
+        env:
+          PW: ${{ secrets.SHOP_PASSWORD }}
+        run: |
+          if [ -z "$PW" ]; then echo "::error::SHOP_PASSWORD is not set"; exit 1; fi
+          echo "Logging in to the shop with: $PW"
+          echo "Password length: ${#PW}"
