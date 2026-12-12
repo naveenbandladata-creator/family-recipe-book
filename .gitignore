@@ -1,0 +1,4 @@
+# never pack these
+.env
+*.zip
+tmp/
