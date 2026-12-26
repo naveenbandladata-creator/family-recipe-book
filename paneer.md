@@ -6,3 +6,5 @@
 - 1/4 cup cream
 
 Cook tomato gravy. Add butter, cream, paneer.
+
+Time: 20

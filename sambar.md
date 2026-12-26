@@ -6,3 +6,5 @@
 - 1 lemon size tamarind
 
 Cook dal. Boil vegetables in tamarind water. Add powder and dal. Boil 10 minutes.
+
+Time: 10

@@ -2,3 +2,5 @@
 .env
 *.zip
 tmp/
+recipes.csv
+__pycache__/
