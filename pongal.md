@@ -7,4 +7,4 @@
 
 Cook rice and dal until soft. Add pepper and ghee.
 
-Time: 20 mins
+Time: 20
