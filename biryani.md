@@ -7,3 +7,5 @@
 - 1 cup yogurt
 
 Cook rice 70%. Layer with chicken masala. Dum 25 minutes.
+
+Time: 25

@@ -8,3 +8,5 @@
 - 1 small piece ginger
 
 Boil water, add tea, milk, sugar. Simmer 4 minutes. Serve hot with biscuits.
+
+Time: 4

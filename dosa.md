@@ -5,3 +5,6 @@
 - 1 tsp salt
 
 Soak 4 hours. Grind. Ferment overnight.
+
+Soak: 240
+Time: 10

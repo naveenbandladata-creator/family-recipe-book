@@ -6,3 +6,5 @@
 - 1 tsp pepper
 
 Boil tomatoes with tamarind. Add powder. Temper with mustard.
+
+Time: 10

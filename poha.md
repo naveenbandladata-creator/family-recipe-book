@@ -5,3 +5,5 @@
 - 1 tsp mustard seeds
 
 Wash the flat rice. Fry onion and mustard seeds. Mix. Cook 5 minutes.
+
+Time: 5
